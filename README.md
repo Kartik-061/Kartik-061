@@ -69,6 +69,12 @@ Of the eight trading research projects I have built, six were retired or rejecte
 
 <div align="center">
 
+Open to internships (software, quant developer, security)
+
+</div>
+
+<div align="center">
+
 📫 Reach me: krishkarthikyamotwani@gmail.com 
 
 </div>
