@@ -69,7 +69,10 @@ Of the eight trading research projects I have built, six were retired or rejecte
 
 <div align="center">
 
-📫 Reach me: krishkarthikyamotwani@gmail.com <\n>
+📫 Reach me: krishkarthikyamotwani@gmail.com 
+
+</div>
+
 Open to internships (software, quant developer, security)
 
 <sub>Forge Terminal is a paper-trading research project.   Nothing here is investment advice.</sub>
