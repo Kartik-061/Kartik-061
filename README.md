@@ -22,7 +22,7 @@ Second-year CSE student at Bennett University (9.0 CGPA, merit scholarship), bui
 
 **[Prism](https://github.com/Kartik-061/prism-sip-calculator)** — a 45-line personal-finance calculator that prints the monthly buy ticket for an equal-weight 5-ETF SIP, built after my own test showed an equal-weight basket beat my active dual-momentum model.
 
-**[BookIQ](https://github.com/Kartik-061/book-intelligence-platform)** — a RAG-based book intelligence platform. Django REST, ChromaDB, Gemini, JWT auth, Docker, PostgreSQL on Render. Retrieval evaluated at MRR@3 = 1.000 on 500+ books, with all 19 assigned tasks delivered.
+**[BookIQ](https://github.com/Kartik-061/book-intelligence-platform)** — a RAG-based book intelligence platform (Django REST, ChromaDB, Gemini, JWT auth, Docker, PostgreSQL on Render), delivered as an internship assignment with all 19 assigned tasks completed.
 
 ### Research record
 
@@ -36,7 +36,7 @@ Second-year CSE student at Bennett University (9.0 CGPA, merit scholarship), bui
 | Sector Terminal | Retired: no edge after baselines | [sector-terminal](https://github.com/Kartik-061/sector-terminal) |
 | Bullion Terminal | Retired: lost to buy-and-hold | [bullion-terminal](https://github.com/Kartik-061/bullion-terminal) |
 | QMOM Terminal | Rejected: trailed plain momentum | [qmom-terminal](https://github.com/Kartik-061/qmom-terminal) |
-| Atlas Terminal | Rejected specification (data not available) | [atlas-terminal](https://github.com/Kartik-061/atlas-terminal) |
+| Atlas Terminal | Rejected: lost to equal-weight; delisted-stock data check failed | [atlas-terminal](https://github.com/Kartik-061/atlas-terminal) |
 
 Everything is paper trading and hypothetical. Nothing here is investment advice.
 
