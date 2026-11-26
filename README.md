@@ -79,8 +79,6 @@ Open to internships (software, quant developer, security)
 
 </div>
 
-Open to internships (software, quant developer, security)
-
 <sub>Forge Terminal is a paper-trading research project.   Nothing here is investment advice.</sub>
 
 </div>
