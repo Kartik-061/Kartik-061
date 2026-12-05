@@ -24,7 +24,7 @@ Second-year CSE student at Bennett University (9.0 CGPA, merit scholarship), bui
 
 **[BookIQ](https://github.com/Kartik-061/book-intelligence-platform)** — a RAG-based book intelligence platform (Django REST, ChromaDB, Gemini, JWT auth, Docker, PostgreSQL on Render), delivered as an internship assignment with all 19 assigned tasks completed.
 
-**[SENTINELS](https://github.com/Kartik-061/Sentinels) - a Bash Linux process monitor built for a systems course (team of 3): /proc telemetry, rule-based risk scoring across 18 behavioral indicators, SHA-256 checks on shell startup files, forensic logs. Dry-run by default; tested with a controlled attack simulator in a VM. A course project, not a production EDR.
+**[SENTINELS](https://github.com/Kartik-061/Sentinels)** - a Bash Linux process monitor built for a systems course (team of 3): /proc telemetry, rule-based risk scoring across 18 behavioral indicators, SHA-256 checks on shell startup files, forensic logs. Dry-run by default; tested with a controlled attack simulator in a VM. A course project, not a production EDR.
 
 ### Research record
 
